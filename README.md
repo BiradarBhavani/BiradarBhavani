@@ -1,9 +1,7 @@
 # Hi 👋, I'm Bhavani
 
 🎓 Computer Science & Engineering Student  
-📊 Aspiring Data Analyst
-
-## 🔥 GitHub Streak
+📊 Aspiring Data scientist & ML Enginner
 
 ## 🔥 GitHub Streak
 
