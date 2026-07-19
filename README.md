@@ -1,4 +1,13 @@
-## Hi there 👋
+# Hi 👋, I'm Bhavani
+
+🎓 Computer Science & Engineering Student  
+📊 Aspiring Data Analyst
+
+## 🔥 GitHub Streak
+
+## 🔥 GitHub Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=BiradarBhavani&theme=default)
 
 <!--
 **BiradarBhavani/BiradarBhavani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
